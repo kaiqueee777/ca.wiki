@@ -26,3 +26,5 @@ val nome2: String = "Ruan"
 
 println("A soma do n1 + n2 é: $resultado")
 }
+
+https://replit.com/@q-KaiqueKaique/Calculadora#main.kt
